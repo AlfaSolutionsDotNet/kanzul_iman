@@ -1,0 +1,17 @@
+Quran - Kanzul Iman for iOS
+Effective December 21, 2026
+
+Reading and storage
+You can read without an account. Bookmarks, reading progress, preferences, Tasbih counts and downloaded content stay in app storage. Prayer settings include your chosen coordinates so the app can calculate times offline. iOS may back up app data according to your settings.
+
+Optional permissions
+Qibla uses location and heading on your device. Live AR processes rear camera frames locally. The app does not upload these readings or images. You can enter coordinates manually. Photos access only adds posters you choose to save. Revoke permissions in iOS Settings. Revoking location access does not erase previously saved prayer coordinates.
+
+Online features
+Recitation and tafsir requests go to AlQuran Cloud, QuranCDN and audio delivery servers. They receive your IP address and requested content identifiers, such as a verse, reciter or edition, to deliver content. Providers may retain server logs under their own policies. The app uses no advertising trackers or analytics SDKs and we do not sell personal data.
+
+Sharing and support
+When you share, open external links or contact us, the selected service receives what you send and applies its own privacy policy. We use support messages and your contact details to answer you and keep them only as long as needed to handle your request or meet legal obligations.
+
+Deletion and contact
+Delete the app to remove its local data. Manage backups and saved photos separately in iOS. For privacy questions, support message deletion or help contacting a content provider, email qadeerhm92@outlook.com.

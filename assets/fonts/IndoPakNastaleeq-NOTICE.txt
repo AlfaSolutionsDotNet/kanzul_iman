@@ -1,0 +1,12 @@
+AlQuran IndoPak by QuranWBW
+Prepared by Ayman Siddiqui and R. Siddiqua for QuranWBW.com and Quran.com.
+Based on the Al Qalam Quran Majeed and Al Qalam Quran Majeed Web fonts.
+Credits include Al Qalam, Ghandhara, the King Fahad Glorious Quran Printing
+Complex, Abdul Majeed Khan, Arif Karim, Shakir-ul-Qadree, and Jawad.
+
+Distributed by the Quranic Universal Library:
+https://qul.tarteel.ai/resources/font/242
+Upstream project and terms:
+https://github.com/marwan/indopak-quran-text
+
+The original font binary and its embedded rights notice are preserved.

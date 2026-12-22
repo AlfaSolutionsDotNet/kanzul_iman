@@ -1,0 +1,60 @@
+name: kanzul_iman_flutter
+description: "Offline Quran reader with the Kanzul Iman translation."
+publish_to: 'none'
+version: 2.0.5+26
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  adhan: ^2.0.0
+  material_ui: ^1.1.0
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/ios/privacy.txt
+    - assets/ios/privacy_ar.txt
+    - assets/qari.txt
+    - assets/fonts/Poppins-OFL.txt
+    - assets/fonts/NotoSansDevanagari-OFL.txt
+    - assets/fonts/NotoNastaliqUrdu-OFL.txt
+    - assets/fonts/NotoSansBengali-OFL.txt
+    - assets/images/
+  fonts:
+    - family: NotoSansDevanagari
+      fonts:
+        - asset: assets/fonts/NotoSansDevanagari.ttf
+    - family: NotoNastaliqUrdu
+      fonts:
+        - asset: assets/fonts/NotoNastaliqUrdu.ttf
+    - family: NotoSansBengali
+      fonts:
+        - asset: assets/fonts/NotoSansBengali.ttf
+    - family: NooreHuda
+      fonts:
+        - asset: assets/fonts/NooreHuda.ttf
+    - family: Arabic
+      fonts:
+        - asset: assets/fonts/arabic.ttf
+    - family: NoorHidayat
+      fonts:
+        - asset: assets/fonts/noorehidayat.ttf
+    - family: NoorHira
+      fonts:
+        - asset: assets/fonts/noorehira.ttf
+    - family: Nastaliq
+      fonts:
+        - asset: assets/fonts/nastaliq.ttf
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
